@@ -1,0 +1,1 @@
+Here are a few ideas you can work on Identihub during GSOC 2018:
