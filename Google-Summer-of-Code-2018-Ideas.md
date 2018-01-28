@@ -34,4 +34,4 @@
 * custom font uploading (TTF / OTF)
 * improve errors and hint popups
 
-## v.1.0 stable ~ end May
+## v.1.0 stable
