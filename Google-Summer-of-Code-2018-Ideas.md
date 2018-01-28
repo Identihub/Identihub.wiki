@@ -3,11 +3,11 @@
 * Open Color scheme for UI: https://yeun.github.io/open-color/ 
 
 
-    ## v.0.3
+## v.0.3
 * Mutiple File Uploader
 * switch SVG previews to PNG for security reasons
 
-    ## v.0.4 
+## v.0.4 
 * Featured Image for Thumbnail https://github.com/uracreative/identihub/issues/14
 * Custom Asset Background Color in Admin view https://github.com/uracreative/identihub/issues/59
 * Redesigned Sidebar Revamp https://github.com/uracreative/identihub/issues/75
@@ -20,7 +20,7 @@
 * Remove "Welcome" screen and replace with Projects (logged in)
 * fix proportions and scale up the imagery in SVG assets in gallery view
 
-    v.0.5 
+## v.0.5 
 * Advanced Devices Responsiveness (Mobile, Tablet, HD, 4K)
 * Asset Drag-n-drop reordering reimplementation
 * Export to PDF
@@ -30,8 +30,8 @@
 * add security question before confirming deletion of a project 
 * drag'n'drop upload for Logos and Photos
 
-    v.1.0 beta ~ end April
+## v.1.0 beta 
 * custom font uploading (TTF / OTF)
 * improve errors and hint popups
 
-    v.1.0 stable ~ end May
+## v.1.0 stable ~ end May
