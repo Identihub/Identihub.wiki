@@ -73,3 +73,9 @@ Edit 'DB_DATABASE' 'DB_USERNAME' and 'DB_PASSWORD' with the ones that you set up
 ```bash
 npm install & npm run production
 ```
+#### Finishing steps
+1. Navigate to your server URL from the web browser.
+2. Click Continue.
+3. Enter localhost in 'database host', your database settings, and fill the rest.
+
+Note: Please use HTTPS. You can get a free SSL certificate using Let's Encrypt. Your users deserve security.
