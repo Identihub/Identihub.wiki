@@ -71,6 +71,8 @@ Edit 'DB_DATABASE' 'DB_USERNAME' and 'DB_PASSWORD' with the ones that you set up
 ```bash
 npm install && npm run production
 ```
+#### Reapply permission settings
+chown -R www-data:www-data /var/www/html
 #### Finishing steps
 1. Navigate to your server URL from the web browser.
 2. Click Continue.
