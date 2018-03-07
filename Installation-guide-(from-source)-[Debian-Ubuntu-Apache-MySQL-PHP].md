@@ -69,7 +69,7 @@ Edit 'DB_DATABASE' 'DB_USERNAME' and 'DB_PASSWORD' with the ones that you set up
 ```
 #### Compile Laravel 
 ```bash
-npm install & npm run production
+npm install && npm run production
 ```
 #### Finishing steps
 1. Navigate to your server URL from the web browser.
