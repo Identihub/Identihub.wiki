@@ -22,7 +22,7 @@ Documentation is an important part of software engineering and community buildin
 Interested in helping us in documenting Identihub better? Join the discussion today: https://chat.ura.design/.
 
 ## Design 
-(content goes here)
+Our community is growing and the need for event posters and social media banners is growing too. In the next days we will publish design materials you can use when organizing an event for Identihub and represent it in the best possible way.
 
 ## Testing 
 If you are considering contributions for Identihub, testing is one of the major ways to help us improve the software. By testing Identihub in different servers or locally you can give us feedback by filing an issue on what is not running properly. Please make sure that someone else has not filed the same issue as you in the past. Don't forget to check closed issues too.  
