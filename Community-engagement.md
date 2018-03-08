@@ -28,7 +28,12 @@ Interested in helping us in documenting Identihub better? Join the discussion to
 (content goes here)
 
 ## Community building
-(content goes here)
+Identihub is consisted of a community of people that contribute to improve the project. In case you are considering to create a new local community please make sure to introduce yourself on Mattermost, our main communications channel. You might find more people near you with the same objectives. You may organize:
+* Meet ups 
+* Localization sprints to bring the website in your language
+* Release parties 
+
+Feel free to organize an event of your own that is not listed above. Make sure you document your events with a few pictures at least. Feel free to share them on our Chat channels or on other web platforms by using the #Identihub hashtag. 
 
 ## l10n
 This weird code means 'localization' and refers to all the work done by our community for the translation of Identihub as a software and other related materials such as www.identihub.co, documentations and more. We will soon add more information here on how you can translate these assets in your language. 
