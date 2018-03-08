@@ -27,7 +27,7 @@ This is an open source software and is our main communication channel. You need 
 
 
 # Code of Conduct
-(content goes here)
+Before starting contributing please read carefully our **Code of Conduct**. Code of Conduct can be found [here](https://github.com/uracreative/identihub/blob/dev/CODE_OF_CONDUCT.md).
 
 
 # License of your contributions
