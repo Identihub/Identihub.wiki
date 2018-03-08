@@ -21,18 +21,13 @@ Page for documenting Community engagement processes.
 # Communication channels
 (content goes here)
 
-## Telegram
-(content goes here)
-
-## IRC 
-Will be available soon
-
-
-
+## Mattermost
+This is an open source software and is our main communication channel. You need to download Mattermost software from their website https://about.mattermost.com/download/ by following the instructions. Mattermost is also available as a mobile app. In order to connect to our channels:
+* (instructions go here)
 
 
 # Code of Conduct
-Before starting contributing please read carefully our **Code of Conduct**. Code of Conduct can be found [here](https://github.com/uracreative/identihub/blob/dev/CODE_OF_CONDUCT.md).
+(content goes here)
 
 
 # License of your contributions
