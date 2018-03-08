@@ -4,7 +4,7 @@ Page for documenting Community engagement processes.
 (content goes here)
 
 ## Report an issue
-(content goes here)
+In case you have faced any unexpected results after using Identihub or having something new to propose, you can always file a new [issue](https://github.com/uracreative/identihub/issues). Please make sure that someone else has not filed the same issue as you in the past. Don't forget to check closed issues too.
 
 ## Documentation
 (content goes here)
@@ -27,7 +27,7 @@ This is an open source software and is our main communication channel. You can a
 If you have any questions on how to contribute don't hesitate to reach out to us: hello@ura.design. 
 
 ## Social networks
-We try to avoid social media for communication purposes (remember our main communication channel is Mattermost), but if you want to get our attention on how to contribute on Twitter please use #Identihub and/or follow @Identihub.
+We try to avoid social media for communication purposes (remember our main communication channel is Mattermost), but if you want to get our attention on how to contribute on Twitter please use #Identihub and/or follow [@identihub](https://twitter.com/identihub).
 
 # Code of Conduct
 At Identihub diversity, inclusion and being nice to each other are fundamental elements of our DNA. We are very serious about this issues and work hard to avoid any misunderstandings between us members of our community.  Having said that please read carefully **Code of Conduct** before starting contributing: https://github.com/uracreative/identihub/blob/dev/CODE_OF_CONDUCT.md. 
