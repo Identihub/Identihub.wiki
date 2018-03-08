@@ -19,11 +19,15 @@ Page for documenting Community engagement processes.
 (content goes here)
 
 # Communication channels
-(content goes here)
 
-## Mattermost
+## Chat
 This is an open source software and is our main communication channel. You can access it through https://chat.ura.design/ and create a new account. Otherwise, you need to download Mattermost software from their website https://about.mattermost.com/download/ by following the instructions. Mattermost is also available as a mobile app. In order to connect to our channels:
-* (instructions go here)
+
+## Email
+If you have any questions on how to contribute don't hesitate to reach out to us: hello@ura.design. 
+
+## Social networks
+We try to avoid social media for communication purposes (remember our main communication channel is Mattermost), but if you want to get our attention on how to contribute on Twitter please use #Identihub and/or follow @Identihub.
 
 # Code of Conduct
 At Identihub diversity, inclusion and being nice to each other are fundamental elements of our DNA. We are very serious about this issues and work hard to avoid any misunderstandings between us members of our community.  Having said that please read carefully **Code of Conduct** before starting contributing: https://github.com/uracreative/identihub/blob/dev/CODE_OF_CONDUCT.md. 
