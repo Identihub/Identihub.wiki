@@ -25,10 +25,10 @@ Interested in helping us in documenting Identihub better? Join the discussion to
 Our community is growing and the need for event posters and social media banners is growing too. In the next days we will publish design materials you can use when organizing an event for Identihub and represent it in the best possible way.
 
 ## Testing 
-If you are considering contributions for Identihub, testing is one of the major ways to help us improve the software. By testing Identihub in different servers or locally you can give us feedback by filing an issue on what is not running properly. Please make sure that someone else has not filed the same issue as you in the past. Don't forget to check closed issues too.  
+If you are considering contributions for Identihub, testing is one of the major ways to help us improve the software. By testing Identihub in different servers or locally you can give us feedback by filing an issue on what is not running properly.  You can file a new issue here: https://github.com/uracreative/identihub/issues.  Please make sure that someone else has not filed the same issue as you in the past. Don't forget to check closed issues too.  
 
 ## Community building
-Identihub is consisted of a community of people that contribute to improve the project. In case you are considering to create a new local community please make sure to introduce yourself on Mattermost, our main communications channel. You might find more people near you with the same objectives. You may organize:
+Identihub is consisted of a community of people that contribute to improve the project. In case you are considering to create a new local community please make sure to introduce yourself on [Mattermost ](https://chat.ura.design/login), our main communications channel. You might find more people near you with the same objectives. You may organize:
 * Meet ups 
 * Localization sprints to bring the website in your language
 * Release parties 
