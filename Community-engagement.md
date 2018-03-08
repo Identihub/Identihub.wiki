@@ -3,23 +3,37 @@ Page for documenting Community engagement processes.
 # How to contribute
 (content goes here)
 
-# Code on GitHub
+## Report an issue
 (content goes here)
 
-# Report a bug
+## Documentation
 (content goes here)
 
-# Developer Docs
+## Design 
 (content goes here)
 
-# Code of Conduct
+## Testing 
 (content goes here)
 
-# Security information
+## Community building
 (content goes here)
 
 # Communication channels
 (content goes here)
+
+## Telegram
+(content goes here)
+
+## IRC 
+Will be available soon
+
+
+
+
+
+# Code of Conduct
+(content goes here)
+
 
 # License of your contributions
 (content goes here)
