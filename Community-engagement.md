@@ -33,4 +33,10 @@ We try to avoid social media for communication purposes (remember our main commu
 At Identihub diversity, inclusion and being nice to each other are fundamental elements of our DNA. We are very serious about this issues and work hard to avoid any misunderstandings between us members of our community.  Having said that please read carefully **Code of Conduct** before starting contributing: https://github.com/uracreative/identihub/blob/dev/CODE_OF_CONDUCT.md. 
 
 # License of your contributions
-(content goes here)
+Below are the licenses for different kind of contributions we receive from our community. 
+
+## Code contributions
+All contributions from our community to our code are released under a AGPL 3.0 license: https://www.gnu.org/licenses/agpl-3.0
+
+## Text, graphics and photos
+Translations of our website, adaptations of posters and photos in other languages are only some examples of contributions from our community. All these materials (and more) are licensed under a Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license: https://creativecommons.org/licenses/by-sa/4.0/
