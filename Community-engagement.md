@@ -4,7 +4,7 @@ Page for documenting Community engagement processes.
 (content goes here)
 
 ## Report an issue
-In case you have faced any unexpected results after using Identihub or having something new to propose, you can always file a new [issue](https://github.com/uracreative/identihub/issues). Please make sure that someone else has not filed the same issue as you in the past. Don't forget to check closed issues too.
+In case you have faced any unexpected results after using Identihub or having something new to propose, you can always file a new issue. You can open a new issue here: https://github.com/uracreative/identihub/issues. Please make sure that someone else has not filed the same issue as you in the past. Don't forget to check closed issues too.
 
 ## Documentation
 (content goes here)
