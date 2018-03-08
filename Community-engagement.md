@@ -18,6 +18,9 @@ In case you have faced any unexpected results after using Identihub or having so
 ## Community building
 (content goes here)
 
+## l10n
+This weird code means 'localization' and refers to all the work done by our community for the translation of Identihub as a software and other related materials such as www.identihub.co, documentations and more. We will soon add more information here on how you can translate these assets in your language. 
+
 # Communication channels
 
 ## Chat
