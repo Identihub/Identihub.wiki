@@ -1,7 +1,7 @@
 Page for documenting Community engagement processes. 
 
 # How to contribute
-There are different ways on how to get involved with Identihub and our community. Below are some of the ways you can get involved with the growing Identihub community, but if you want to contribute in a way that is not documented here feel free to contact us at hello[at]ura.design.
+There are different ways on how to get involved with Identihub and our community. Below are some of the ways you can get involved with the growing Identihub community, but if you want to contribute in a way that is not documented here feel free to contact us at hello@ura.design.
 
 ## Report an issue
 In case you have faced any unexpected results after using Identihub or having something new to propose, you can always file a new issue. You can open a new issue here: https://github.com/uracreative/identihub/issues. Please make sure that someone else has not filed the same issue as you in the past. Don't forget to check closed issues too.
