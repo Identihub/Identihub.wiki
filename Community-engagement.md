@@ -22,7 +22,7 @@ Page for documenting Community engagement processes.
 (content goes here)
 
 ## Mattermost
-This is an open source software and is our main communication channel. You need to download Mattermost software from their website https://about.mattermost.com/download/ by following the instructions. Mattermost is also available as a mobile app. In order to connect to our channels:
+This is an open source software and is our main communication channel. You can access it through https://chat.ura.design/ and create a new account. Otherwise, you need to download Mattermost software from their website https://about.mattermost.com/download/ by following the instructions. Mattermost is also available as a mobile app. In order to connect to our channels:
 * (instructions go here)
 
 
