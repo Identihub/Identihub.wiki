@@ -46,6 +46,9 @@ Mattermost is an open source software and is our main communication channel. You
 ## Email
 If you have any questions on how to contribute don't hesitate to reach out to us: hello@ura.design. 
 
+##
+You can join discussion on IRC. Join #ura on freenode.net. Our IRC channel is bridged with Mattermost. This means that messages from IRC will appear on both sides.  
+
 ## Social networks
 We try to avoid social media for communication purposes (remember our main communication channel is Mattermost), but if you want to get our attention on how to contribute on Twitter please use #Identihub and/or follow [@identihub](https://twitter.com/identihub).
 
