@@ -3,7 +3,7 @@
 add-apt-repository ppa:ondrej/php
 apt-get update && apt-get upgrade
 apt-get install  apache2 mysql-server php7.1 libapache2-mod-php7.1 php7.1-mcrypt php7.1-mysql php7.1-curl php7.1-json php7.1-mbstring php7.1-xml composer unzip libmagickwand-dev imagemagick php7.1-dev librsvg2-bin php7.1-imagick
-update-alternatives --set php /usr/bin/php7.2
+update-alternatives --set php /usr/bin/php7.1
 ```
 You will need to set up a password for your database root account. 
 Next you need to login to the root account in your database program
