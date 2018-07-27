@@ -7,10 +7,13 @@ If you already have an account you will have to click on the "_Login_" button on
 
 ![Login interface](https://user-images.githubusercontent.com/23120908/43322957-86e3cdb4-91b0-11e8-84df-3c3f9f8dc185.png)
 
+
 ### Create a new account
 When registering for the very first time you will be prompted to a tab where you will have to submit a valid email address and a password. (See picture below) After registration, an account activation email will be sent to you. Make sure you check your "Spam" folder! Once you click on the activation link (which you will receive via email), you can create a new page for your project. At first you will have to add the project's name. The project's name will be added later on the link that will be generated for your project. If accidentally made a typo, you will have the chance to correct it once you create the page. The link will change as well. If your project's name clashes with an other project, automatically an other link will be generated, different from the first one. This will happen by adding a few characters/ numbers at the end. You can change that as well by adding any preferred characters by you but always it has to be a unique name.
 
 ![Registration interface](https://user-images.githubusercontent.com/23120908/43323109-fef7a690-91b0-11e8-90c2-1bce8618b233.png)
 
- 
 
+Once you create your page, you will see that an Identihub page is divided on four different sections.(See picture below) Please visit https://github.com/uracreative/identihub/wiki/Different-sections-on-Identihub to check how every section work. Although, you don't have to use them all.
+
+![Logged in interface](https://user-images.githubusercontent.com/23120908/43323817-f2cc3c80-91b2-11e8-886d-a8be7df0d454.png)
