@@ -17,3 +17,13 @@ When registering for the very first time you will be prompted to a tab where you
 Once you create your page, you will see that an Identihub page is divided on four different sections.(See picture below) Please visit https://github.com/uracreative/identihub/wiki/Different-sections-on-Identihub to check how every section work. Although, you don't have to use them all.
 
 ![Logged in interface](https://user-images.githubusercontent.com/23120908/43323817-f2cc3c80-91b2-11e8-886d-a8be7df0d454.png)
+
+#### Add another project
+
+![secondproject](https://user-images.githubusercontent.com/23120908/43368550-49bba1b8-935f-11e8-8302-75caa1f48c3e.png)
+
+On Identihub with the same _admin account_ you can create more than one projects. (See picture above) Those projects don't have to be necessarily related to each other. Having said that, another link will be created for you to share your project. All projects you can create need to follow the rules for the different sections. For that, please visit https://github.com/uracreative/identihub/wiki/Different-sections-on-Identihub and follow the steps here. 
+
+If you wish to delete a project you can do that from the same interface by clicking on the "x" sign you will see when you hover with your mouse pointer over the project you will delete. You will be asked to confirm once more where you are sure you want to delete your project. All assets on this project will be deleted permanently!
+
+**WARNING:** once you delete a project there is no way to bring it back. Deleted items cannot be retrieved.
