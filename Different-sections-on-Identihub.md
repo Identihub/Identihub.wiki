@@ -35,7 +35,8 @@ As the visual identity of your project might be associated with images, posters 
 
 **WARNING:** once you delete a font there is no way to bring it back. Deleted items cannot be retrieved.
 
-_**For all the sections mentioned above (logos, colours, fonts, images) you can add more than one section. Sections don't have to be necessarily linked to each other. **_
+#### Subsections
+When you hover with your mouse pointer over the plus sign on "Logos", "Colours" and "Images" you will see a "Add new section" label. By clicking "Add new section" you will be able to create more than one sections for for the same asset. For example, you can add another section for the different variations of your logo (ex. icon, horizontal, vertical, etc) or  another section for your secondary colours. Although, all the new sections need to be accordant with the above limitations for each section. 
 
 
 
