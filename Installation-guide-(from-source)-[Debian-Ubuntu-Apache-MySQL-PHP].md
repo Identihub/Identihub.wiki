@@ -35,7 +35,7 @@ Next we need to configure Apache
     DocumentRoot /var/www/html/public
 
     <Directory /var/www/html/>
-        Options Indexes FollowSymLinks
+        Options FollowSymLinks
         AllowOverride All
         Require all granted
     </Directory>
