@@ -28,6 +28,8 @@ sudo dpkg -i mysql-apt-config_0.8.13-1_all.deb
 ```
 You will be asked to set a root password during the configuration phase of the installation. Choose and confirm a secure password to continue. Next, a prompt will appear asking for you to select a default authentication plugin. Read the display to understand the choices. If you are not sure, choosing Use Strong Password Encryption is safer.
 ```
+sudo apt update 
+sudo apt install mysql-server
 sudo systemctl restart mysql
 sudo mysql_secure_installation
 ```
