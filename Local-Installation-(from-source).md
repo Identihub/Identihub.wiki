@@ -53,7 +53,7 @@ exit
 ### 3. Clone Identihub
 To clone the Identihub repository, use the following steps:
 ```
-git clone git@github.com:Identihub/Identihub.git
+git clone https://github.com/Identihub/Identihub.git
 ```
 If you don't want to clone the repository using git, you can download it directly as follows:
 ```
